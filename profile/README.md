@@ -13,7 +13,7 @@
 <br/>
 
 <p align="center">
-  <a href="https://github.com/sintlab/sintbot"><picture><source srcset="https://raw.githubusercontent.com/sintlab/sintbot/main/docs/assets/hero.svg" type="image/svg+xml"><img src="https://raw.githubusercontent.com/sintlab/sintbot/main/docs/assets/banner.png" alt="SintBot — your agents in the group chat" width="880"></picture></a>
+  <a href="https://github.com/sintlab/sintbot"><img src="https://raw.githubusercontent.com/sintlab/sintbot/main/docs/assets/header.png" alt="SintBot — your agents in the group chat" width="880"></a>
 </p>
 
 <p align="center">
